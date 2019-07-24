@@ -45,8 +45,31 @@
 | id          | integer   | not null, primary key   |
 | card_id     | integer   | not null, foreign_key   |
 | author_id       | integer    | not null, foreign_key                |
-| body | string    | allow null              |
+| body | string    | not null              |
 | ord         | integer   | not null                |
+
+## Labels
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| color       | string    | not null                |
+| name        | string    | allow null              |
+
+## Due-Dates
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| card_id     | integer   | not null, unique, foreign key|
+| date        | datetime  | not null                |
+| reminder    | datetime  | allow null              |
+
+## Checklist Items
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| card_id     | integer   | not null, foreign key   |
+| done        | boolean   | not null, default false |
+| body        | string    | not null                |
 
 ## Board-Admins
 | column name | data type | details |
@@ -84,5 +107,16 @@
 | user_id     | integer   | foreign key |
 | card_id    | integer   | foreign key |
 
+## Card-Watchers
+| column name | data type | details |
+|-------------|-----------|---------|
+| user_id     | integer   | foreign key |
+| card_id    | integer   | foreign key |
+
+## Card-Labels
+| column name | data type | details |
+|-------------|-----------|---------|
+| card_id     | integer   | foreign key |
+| label_id    | integer   | foreign key |
 
 
