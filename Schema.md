@@ -39,7 +39,6 @@
 | description | string    | allow null              |
 
 ## Board-Admins
-| user_id | board_id |
 | column name | data type | details |
 |-------------|-----------|---------|
 | user_id     | integer   |         |
