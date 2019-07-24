@@ -37,9 +37,52 @@
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 | description | string    | allow null              |
+| ord         | integer   | not null                |
+
+## Comments
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| card_id     | integer   | not null, foreign_key   |
+| author_id       | integer    | not null, foreign_key                |
+| body | string    | allow null              |
+| ord         | integer   | not null                |
 
 ## Board-Admins
 | column name | data type | details |
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | board_id    | integer   | foreign key |
+
+## Board-Members
+| column name | data type | details |
+|-------------|-----------|---------|
+| user_id     | integer   | foreign key |
+| board_id    | integer   | foreign key |
+
+## Board-Watchers
+| column name | data type | details |
+|-------------|-----------|---------|
+| user_id     | integer   | foreign key |
+| board_id    | integer   | foreign key |
+
+## Board-Lists
+| column name | data type | details |
+|-------------|-----------|---------|
+| list_id     | integer   | foreign key |
+| board_id    | integer   | foreign key |
+
+## List-Cards
+| column name | data type | details |
+|-------------|-----------|---------|
+| list_id     | integer   | foreign key |
+| card_id    | integer   | foreign key |
+
+## Card-Members
+| column name | data type | details |
+|-------------|-----------|---------|
+| user_id     | integer   | foreign key |
+| card_id    | integer   | foreign key |
+
+
+
