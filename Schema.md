@@ -20,6 +20,8 @@
 | description |   string  | allow null              |
 | starred     |  boolean  | not null, default false |
 
+Creator_id references User table
+
 ## Lists
 | column name | data type | details                 |
 |-------------|:-----------:|-------------------------|
