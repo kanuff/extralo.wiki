@@ -19,6 +19,7 @@
 | title       |   string  | not null                |
 | description |   string  | allow null              |
 | starred     |  boolean  | not null, default false |
+
 `creator_id` references `User table`
 
 ## Lists
@@ -29,6 +30,7 @@
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 | ord         | integer   | not null                |
+
 `board_id` references `Board table`
 `ord` determines the List position within a Board
 
@@ -41,6 +43,7 @@
 | title       | string    | not null                |
 | description | string    | allow null              |
 | ord         | integer   | not null                |
+
 `list_id` references `List table`
 `ord` determines the Card position within a List
 
@@ -52,6 +55,7 @@
 | author_id       | integer    | not null, foreign_key                |
 | body | string    | not null              |
 | ord         | integer   | not null                |
+
 `card_id` references `Card table`
 `author_id` references `User table`
 `ord` determines the Comment position within a Card
@@ -68,6 +72,7 @@
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
 | description | string    | not null, unique        |
+
 | receiver_type | string| not null |
 `receiver_type` is a string of either "Card", "List", or "Board" that describe what object received the action
 `description` states what the action performed was i.e. "archived list" or "moved card"
@@ -80,6 +85,7 @@
 | card_id     | integer   | not null, unique, foreign key|
 | date        | datetime  | not null                |
 | reminder    | datetime  | allow null              |
+
 `card_id` references `Card table`
 
 ## Checklist Items
@@ -89,6 +95,7 @@
 | card_id     | integer   | not null, foreign key   |
 | done        | boolean   | not null, default false |
 | body        | string    | not null                |
+
 `card_id` references `Card table`
 
 ## Board-Admins
@@ -96,6 +103,7 @@
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | board_id    | integer   | foreign key |
+
 The combination of [`user_id`, `board_id`] is unique - a user cannot be an admin to the same board twice
 
 
@@ -106,6 +114,7 @@ The combination of [`user_id`, `board_id`] is unique - a user cannot be an admin
 | board_id    | integer   | foreign key |
 | can_comment    | boolean   | default false|
 | can_edit    | boolean   | default false |
+
 The combination of [`user_id`, `board_id`] is unique - a user cannot belong to the same board twice
 
 ## Board-Watchers
@@ -113,6 +122,7 @@ The combination of [`user_id`, `board_id`] is unique - a user cannot belong to t
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | board_id    | integer   | foreign key |
+
 The combination of [`user_id`, `board_id`] is unique - a user cannot watch the same board twice
 
 ## Board-Lists
@@ -133,6 +143,7 @@ The combination of [`user_id`, `board_id`] is unique - a user cannot watch the s
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | card_id    | integer   | foreign key |
+
 The combination of [`user_id`, `card_id`] is unique - a user cannot belong to the same card twice
 
 
@@ -141,6 +152,7 @@ The combination of [`user_id`, `card_id`] is unique - a user cannot belong to th
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | card_id    | integer   | foreign key |
+
 The combination of [`user_id`, `card_id`] is unique - a User cannot watch the same Card twice
 
 ## Card-Labels
@@ -148,6 +160,7 @@ The combination of [`user_id`, `card_id`] is unique - a User cannot watch the sa
 |-------------|-----------|---------|
 | card_id     | integer   | foreign key |
 | label_id    | integer   | foreign key |
+
 The combination of [`card_id`, `label_id`] is unique - a Card cannot have the same Label twice
 
 
