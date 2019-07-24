@@ -41,5 +41,5 @@
 ## Board-Admins
 | column name | data type | details |
 |-------------|-----------|---------|
-| user_id     | integer   |         |
-| board_id    | integer   |         |
+| user_id     | integer   | foreign key |
+| board_id    | integer   | foreign key |
