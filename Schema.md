@@ -55,6 +55,14 @@
 | color       | string    | not null                |
 | name        | string    | allow null              |
 
+## Actions
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| description | string    | not null, unique        |
+| reciever_type | string| not null |
+
+
 ## Due-Dates
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
@@ -82,6 +90,9 @@
 |-------------|-----------|---------|
 | user_id     | integer   | foreign key |
 | board_id    | integer   | foreign key |
+| can_comment    | boolean   | default false|
+| can_edit    | boolean   | default false |
+
 
 ## Board-Watchers
 | column name | data type | details |
@@ -119,4 +130,8 @@
 | card_id     | integer   | foreign key |
 | label_id    | integer   | foreign key |
 
-
+## User-Activity
+| column name | data type | details |
+|-------------|-----------|---------|
+| user_id     | integer   | foreign key |
+| action_id    | integer   | foreign key |
