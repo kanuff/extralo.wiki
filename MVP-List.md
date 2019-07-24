@@ -1,1 +1,1 @@
-MVP list goes here
+Extralo, a Trello clone, allows users to create boards, add cards, and manage a project and its workflow without constraints, morphing to be as light or detailed as a user requires.
