@@ -1,7 +1,7 @@
 
   {
     "entities": {
-    " users": {
+    "users": {
       "6": {
         "id": 6,
         "username": "heavybee"
