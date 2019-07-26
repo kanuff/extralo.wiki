@@ -28,10 +28,11 @@
 | board_id    | integer   | not null, foreign key   |
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
-| ord         | integer   | not null                |
+| next_list_id     | integer   | not null                |
+| prev_list_id     | integer   | not null                |
 
 * `board_id` references `Board table`
-* `ord` determines the List position within a Board
+* `next_list_id` and `prev_list_id` self-reference the `List` table to create linked-lists of `List` objects
 
 ## Cards
 | column name | data type | details                 |
@@ -41,10 +42,12 @@
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 | description | string    | allow null              |
-| ord         | integer   | not null                |
+| next_card_id     | integer   | not null                |
+| prev_card_id     | integer   | not null                |
+
 
 * `list_id` references `List table`
-* `ord` determines the Card position within a List
+* `next_card_id` and `prev_card_id` self-reference the `Card` table to create linked-lists of `Card` objects
 
 ## Comments
 | column name | data type | details                 |
@@ -53,11 +56,12 @@
 | card_id     | integer   | not null, foreign_key   |
 | author_id       | integer    | not null, foreign_key                |
 | body | string    | not null              |
-| ord         | integer   | not null                |
+| next_comment_id     | integer   | not null                |
+| prev_comment_id     | integer   | not null                |
 
 * `card_id` references `Card table`
 * `author_id` references `User table`
-* `ord` determines the Comment position within a Card
+* `next_comment_id` and `prev_comment_id` self-reference the `Comment` table to create linked-lists of `Comment` objects
 
 ## Labels
 | column name | data type | details                 |
