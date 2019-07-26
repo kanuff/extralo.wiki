@@ -6,7 +6,10 @@ Component Organization:
         * `NavBar`
         * `Switch` All Main Routes `Switch
         * `Footer`
-### The `routes` below will be defined in `App` and render between the `NavBar` and `Footer`
+
+***
+
+The `routes` below will be defined in `App` and render between the `NavBar` and `Footer`
 * `/`
     * `Homepage`
 * `/login` 
