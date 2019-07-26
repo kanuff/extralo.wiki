@@ -70,36 +70,42 @@
       "2": {
         "id": 2,
         "title": "Interview Pam",
-        "ord": 1,
+        "next_card_id": 0,
+        "prev_card_id": 0,
         "member_ids": "[14, 6]",
         "comment_ids": "[76]"
       },
       "4": {
         "id": 4,
         "title": "Learn to bake",
-        "ord": 1
+        "next_card_id": 10,
+        "prev_card_id": 0,
       },
       "10": {
         "id": 10,
         "title": "Make treehouse in backyard",
-        "ord": 2
+        "next_card_id": 0,
+        "prev_card_id": 4,
       },
       "29": {
         "id": 29,
         "title": "Check warehouse",
         "description": "Address is 1725 Slough Ave",
-        "ord": 2
+        "next_card_id": 0,
+        "prev_card_id": 41,
       },
       "41": {
         "id": 41,
         "title": "Check space at Vance Fridge office",
-        "ord": 1,
+        "next_card_id": 29,
+        "prev_card_id": 0,
         "member_ids": "[32]"
       },
       "91": {
         "id": 91,
         "title": "Make a todo-list",
-        "ord": 1
+        "next_card_id": 0,
+        "prev_card_id": 0,
       }
     },
     "comments": {
@@ -107,7 +113,8 @@
         "id": 76,
         "author_id": 32,
         "body": "Can't make the Skype call, let me know how it goes",
-        "ord": 1
+        "next_comment_id": 0,
+        "prev_comment_id": 0,
       }
     }
   },
