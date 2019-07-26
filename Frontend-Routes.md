@@ -20,4 +20,6 @@ Component Organization:
     * `BoardShow`
         * `ListItem`
             * `CardItem`
+* `/card/:id`
+    * `CardShow`
 
