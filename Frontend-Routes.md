@@ -16,6 +16,8 @@ The `routes` below will be defined in `App` and render between the `NavBar` and 
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/user/:id`
+    * `UserProfile`
 * `/:user_id/boards`
     * `BoardIndex`
         * `BoardIndexItems`
