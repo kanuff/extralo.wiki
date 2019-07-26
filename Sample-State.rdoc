@@ -48,7 +48,8 @@
       "12": {
         "id": 12,
         "title": "Done",
-        "ord": 2,
+        "next_list_id": 0,
+        "prev_list_id": 3,
         "card_ids": "[91]"
       },
       "19": {
