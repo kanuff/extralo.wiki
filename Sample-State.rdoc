@@ -21,13 +21,13 @@
         "title": "Scranton Mural Association",
         "description": "Making the world a paper place",
         "member_ids": "[14, 6, 32]",
-        "list_ids": "[11]" //only need to pass the ids of the root node
+        "root_list_ids": "[11]"
       },
       "11": {
         "id": 11,
         "title": "Personal Projects",
         "member_ids": "[14]",
-        "list_ids": "[3]"
+        "root_list_ids": "[3]"
       }
     },
     "lists": {
@@ -36,21 +36,21 @@
         "title": "Doing",
         "next_list_id": 12,
         "prev_list_id": 0,
-        "card_ids": "[4,10]"
+        "root_card_id": "4"
       },
       "11": {
         "id": 11,
         "title": "Find artist",
         "next_list_id": 27,
         "prev_list_id": 0,
-        "card_ids": "[2]"
+        "root_card_id": "2"
       },
       "12": {
         "id": 12,
         "title": "Done",
         "next_list_id": 0,
         "prev_list_id": 3,
-        "card_ids": "[91]"
+        "root_card_id": "91"
       },
       "19": {
         "id": 19,
@@ -63,7 +63,7 @@
         "title": "Find location",
         "next_list_id": 19,
         "prev_list_id": 11,
-        "card_ids": "[41, 29]"
+        "root_card_id": "41"
       }
     },
     "cards": {
@@ -73,7 +73,7 @@
         "next_card_id": 0,
         "prev_card_id": 0,
         "member_ids": "[14, 6]",
-        "comment_ids": "[76]"
+        "root_comment_id": "76"
       },
       "4": {
         "id": 4,
