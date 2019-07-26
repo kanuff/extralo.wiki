@@ -21,7 +21,7 @@
         "title": "Scranton Mural Association",
         "description": "Making the world a paper place",
         "member_ids": "[14, 6, 32]",
-        "list_ids": "[11]" //only need to pass the id of the root node
+        "list_ids": "[11]" //only need to pass the ids of the root node
       },
       "11": {
         "id": 11,
