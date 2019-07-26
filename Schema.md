@@ -26,8 +26,8 @@
 |-------------|:-----------:|-------------------------|
 | id          | integer   | not null, primary key   |
 | board_id    | integer   | not null, foreign key   |
-| next_list_id     | integer   | not null                |
-| prev_list_id     | integer   | not null                |
+| next_list_id     | integer   | not null, foreign key           |
+| prev_list_id     | integer   | not null, foreign key   |
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 
@@ -40,8 +40,8 @@
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
 | list_id     | integer   | not null, foreign_key   |
-| next_card_id     | integer   | not null                |
-| prev_card_id     | integer   | not null                |
+| next_card_id     | integer   | not null, foreign key                |
+| prev_card_id     | integer   | not null, foreign key                |
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 | description | string    | allow null              |
@@ -57,8 +57,8 @@
 | id          | integer   | not null, primary key   |
 | card_id     | integer   | not null, foreign_key   |
 | author_id       | integer    | not null, foreign_key                |
-| next_comment_id     | integer   | not null                |
-| prev_comment_id     | integer   | not null                |
+| next_comment_id     | integer   | not null, foreign key                |
+| prev_comment_id     | integer   | not null, foreign key                |
 | body | string    | not null              |
 
 * `card_id` references `Card table`
