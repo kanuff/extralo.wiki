@@ -34,13 +34,15 @@
       "3": {
         "id": 3,
         "title": "Doing",
-        "ord": 1,
+        "next_list_id": 12,
+        "prev_list_id": 0,
         "card_ids": "[4,10]"
       },
       "11": {
         "id": 11,
         "title": "Find artist",
-        "ord": 1,
+        "next_list_id": 27,
+        "prev_list_id": 0,
         "card_ids": "[2]"
       },
       "12": {
@@ -52,12 +54,14 @@
       "19": {
         "id": 19,
         "title": "Decide theme",
-        "ord": 3
+        "next_list_id": 0,
+        "prev_list_id": 19,
       },
       "27": {
         "id": 27,
         "title": "Find location",
-        "ord": 2,
+        "next_list_id": 19,
+        "prev_list_id": 11,
         "card_ids": "[41, 29]"
       }
     },
