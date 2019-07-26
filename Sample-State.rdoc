@@ -21,13 +21,13 @@
         "title": "Scranton Mural Association",
         "description": "Making the world a paper place",
         "member_ids": "[14, 6, 32]",
-        "list_ids": "[27, 11, 19]"
+        "list_ids": "[11]"
       },
       "11": {
         "id": 11,
         "title": "Personal Projects",
         "member_ids": "[14]",
-        "list_ids": "[3, 12]"
+        "list_ids": "[3]"
       }
     },
     "lists": {
