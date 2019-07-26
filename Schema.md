@@ -26,10 +26,11 @@
 |-------------|:-----------:|-------------------------|
 | id          | integer   | not null, primary key   |
 | board_id    | integer   | not null, foreign key   |
-| archived    | boolean   | not null, default false |
-| title       | string    | not null                |
 | next_list_id     | integer   | not null                |
 | prev_list_id     | integer   | not null                |
+| archived    | boolean   | not null, default false |
+| title       | string    | not null                |
+
 
 * `board_id` references `Board table`
 * `next_list_id` and `prev_list_id` self-reference the `List` table to create linked-lists of `List` objects
@@ -39,11 +40,12 @@
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
 | list_id     | integer   | not null, foreign_key   |
+| next_card_id     | integer   | not null                |
+| prev_card_id     | integer   | not null                |
 | archived    | boolean   | not null, default false |
 | title       | string    | not null                |
 | description | string    | allow null              |
-| next_card_id     | integer   | not null                |
-| prev_card_id     | integer   | not null                |
+
 
 
 * `list_id` references `List table`
@@ -55,9 +57,9 @@
 | id          | integer   | not null, primary key   |
 | card_id     | integer   | not null, foreign_key   |
 | author_id       | integer    | not null, foreign_key                |
-| body | string    | not null              |
 | next_comment_id     | integer   | not null                |
 | prev_comment_id     | integer   | not null                |
+| body | string    | not null              |
 
 * `card_id` references `Card table`
 * `author_id` references `User table`
